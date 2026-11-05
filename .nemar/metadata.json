@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jamila Akhter": {
+      "orcid": "0009-0006-2403-7395"
+    },
+    "Hammad Nazeer": {},
+    "Noman Naseer": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30953618.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.NPh.13.S3.S32604",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000791",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000791",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "25.20 MB (18 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy participants using the NIRSport2 system (NIRx) at about 10.17 Hz. The task followed a block design of 10 s hand-gripping periods alternating with 20 s rest. This copy is a BIDS-NIRS (SNIRF) conversion of 17 unique recordings from the original figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 system at wavelengths of 760 and 850 nm. Each run began with 30 s of rest, followed by 11 blocks of 10 s hand gripping and 20 s rest, and a final rest period. Recordings were converted to BIDS-NIRS with signals left unfiltered and unmodified.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "hand grip"
+    },
+    {
+      "term": "motor activity"
+    },
+    {
+      "term": "NIRSport2"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "de1c4cfd111c13bc763dbede512898839944d9f0aa6daa0e5a3414919f8df5e3"
+}
