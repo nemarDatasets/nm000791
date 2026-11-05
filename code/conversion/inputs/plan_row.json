@@ -1,0 +1,18 @@
+{
+ "id": "figshare_30953618",
+ "cid": "figshare:30953618",
+ "decision": "convert",
+ "reason": "canonical replacement for figshare_28518803 (review finding); local /voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/30953618",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "unknown",
+ "participants": "unknown",
+ "format": "snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.03",
+ "n_files": "1",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/30953618",
+ "title": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)"
+}

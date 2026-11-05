@@ -1,0 +1,9 @@
+Paper: fNIRS dataset of motor hand-gripping activity using the NIRSport2 system
+DOI: https://doi.org/10.1117/1.nph.13.s3.s32604
+Journal / year: Neurophotonics 2026
+File: 10.1117_1.nph.13.s3.s32604.pdf (sha256 2f3f9f3b981b1507abb07c3e3f38e7f8eecc1c57a6b4c03a946d15aca0b7ac65, 2032507 bytes)
+Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf)
+Version: publishedVersion (PMC)
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC13580398.1/PMC13580398.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:31:29Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

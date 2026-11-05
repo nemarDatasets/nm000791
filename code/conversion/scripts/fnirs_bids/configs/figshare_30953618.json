@@ -1,0 +1,23 @@
+{
+ "subjects_expected": 17,
+ "subjects_evidence": "17 distinct participants after removing 23 byte-identical copies (signal fingerprint); review of figshare_28518803 found Sub_2/19, Sub_3/12, Sub_20/15 identical",
+ "paper_doi": "10.1117/1.NPh.13.S3.S32604",
+ "participants_csv": {
+  "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/participants.tsv",
+  "id_col": "participant_id",
+  "id_regex": "sub-sub_(\\d+)",
+  "cols": {
+   "gender": "sex",
+   "age": "age"
+  }
+ },
+ "participants_note": [
+  "sex and age from the release's participants.tsv; the recordings labelled 12, 15 and 19 are byte-identical to those released as 3, 20 and 2, whose listed sex/age differ, so the demographics of 12, 15 and 19 may not belong to the data"
+ ],
+ "events_note": "The release's BIDS part gives one identical block timetable for every run (rest 30 s, then 11 x [hand_grip 10 s, rest 20 s], final rest); these are protocol times, not recorded triggers.",
+ "known_gaps": [
+  "the release holds 20 runs, but runs 2 and 19, 3 and 12, and 20 and 15 are identical files; the data of three of the 20 participants are therefore not in the release, and which participant each duplicated recording belongs to is unknown"
+ ],
+ "exclude_regex": "/sourcedata/",
+ "subject_regex": "/sub-sub_(\\d+)/"
+}

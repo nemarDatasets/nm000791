@@ -1,0 +1,1149 @@
+{
+ "cid": "figshare:30953618",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/30953618",
+ "time": "2026-11-04T13:53:03Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "33cb62995a8be36f",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/1.snirf",
+   "size": 870591
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3459,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "316fc8cee0bd332a",
+   "duration_s": 340.0344064880806,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/10.snirf",
+   "size": 1087657
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3461,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "2b1592992bc95f9e",
+   "duration_s": 340.2310149913984,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/11.snirf",
+   "size": 1110579
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "887a4d51ad3ecb1e",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/12.snirf",
+   "size": 1067447
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3470,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "b758479fc237cb8f",
+   "duration_s": 341.11575325632833,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/13.snirf",
+   "size": 1123663
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "8b186652a7810aa3",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/14.snirf",
+   "size": 1078873
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "dc870c85369d481b",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/15.snirf",
+   "size": 1095011
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3465,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "0491a9193b05edf2",
+   "duration_s": 340.6242319980339,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/16.snirf",
+   "size": 1067650
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3461,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "2592e1b5785119bd",
+   "duration_s": 340.2310149913984,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/17.snirf",
+   "size": 1102889
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3464,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "cfcf472644051203",
+   "duration_s": 340.52592774637503,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/18.snirf",
+   "size": 1059979
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "716ca50ade46ee79",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/19.snirf",
+   "size": 841253
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "716ca50ade46ee79",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/2.snirf",
+   "size": 841253
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "dc870c85369d481b",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/20.snirf",
+   "size": 1095011
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "887a4d51ad3ecb1e",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/3.snirf",
+   "size": 1067447
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "25e2a9da9a644605",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/4.snirf",
+   "size": 853760
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ddbbba5b44239265",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/5.snirf",
+   "size": 874662
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3461,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "6922bf28af09e642",
+   "duration_s": 340.2310149913984,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/6.snirf",
+   "size": 879420
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3465,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "955efdd93ca8cdd0",
+   "duration_s": 340.6242319980339,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/7.snirf",
+   "size": 853349
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3460,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f01e5a2659b04bd6",
+   "duration_s": 340.13271073973954,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/8.snirf",
+   "size": 874738
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3465,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "5ce0ad6ec9b034ef",
+   "duration_s": 340.6242319980339,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/9.snirf",
+   "size": 923559
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "33cb62995a8be36f",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_1/nirs/sub-sub_1_task-Motor_run-1_nirs.snirf",
+   "size": 870591
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3459,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "316fc8cee0bd332a",
+   "duration_s": 340.0344064880806,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_10/nirs/sub-sub_10_task-Motor_run-10_nirs.snirf",
+   "size": 1087657
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3461,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "2b1592992bc95f9e",
+   "duration_s": 340.2310149913984,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_11/nirs/sub-sub_11_task-Motor_run-11_nirs.snirf",
+   "size": 1110579
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "887a4d51ad3ecb1e",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_12/nirs/sub-sub_12_task-Motor_run-12_nirs.snirf",
+   "size": 1067447
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3470,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "b758479fc237cb8f",
+   "duration_s": 341.11575325632833,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_13/nirs/sub-sub_13_task-Motor_run-13_nirs.snirf",
+   "size": 1123663
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "8b186652a7810aa3",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_14/nirs/sub-sub_14_task-Motor_run-14_nirs.snirf",
+   "size": 1078873
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "dc870c85369d481b",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_15/nirs/sub-sub_15_task-Motor_run-15_nirs.snirf",
+   "size": 1095011
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3465,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "0491a9193b05edf2",
+   "duration_s": 340.6242319980339,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_16/nirs/sub-sub_16_task-Motor_run-16_nirs.snirf",
+   "size": 1067650
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3461,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "2592e1b5785119bd",
+   "duration_s": 340.2310149913984,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_17/nirs/sub-sub_17_task-Motor_run-17_nirs.snirf",
+   "size": 1102889
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3464,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "cfcf472644051203",
+   "duration_s": 340.52592774637503,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_18/nirs/sub-sub_18_task-Motor_run-18_nirs.snirf",
+   "size": 1059979
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "716ca50ade46ee79",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_19/nirs/sub-sub_19_task-Motor_run-19_nirs.snirf",
+   "size": 841253
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "716ca50ade46ee79",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_2/nirs/sub-sub_2_task-Motor_run-2_nirs.snirf",
+   "size": 841253
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "dc870c85369d481b",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_20/nirs/sub-sub_20_task-Motor_run-20_nirs.snirf",
+   "size": 1095011
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3462,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "887a4d51ad3ecb1e",
+   "duration_s": 340.3293192430573,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_3/nirs/sub-sub_3_task-Motor_run-3_nirs.snirf",
+   "size": 1067447
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "25e2a9da9a644605",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_4/nirs/sub-sub_4_task-Motor_run-4_nirs.snirf",
+   "size": 853760
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3463,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ddbbba5b44239265",
+   "duration_s": 340.42762349471616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_5/nirs/sub-sub_5_task-Motor_run-5_nirs.snirf",
+   "size": 874662
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3461,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "6922bf28af09e642",
+   "duration_s": 340.2310149913984,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_6/nirs/sub-sub_6_task-Motor_run-6_nirs.snirf",
+   "size": 879420
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3465,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "955efdd93ca8cdd0",
+   "duration_s": 340.6242319980339,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_7/nirs/sub-sub_7_task-Motor_run-7_nirs.snirf",
+   "size": 853349
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3460,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f01e5a2659b04bd6",
+   "duration_s": 340.13271073973954,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_8/nirs/sub-sub_8_task-Motor_run-8_nirs.snirf",
+   "size": 874738
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3465,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "5ce0ad6ec9b034ef",
+   "duration_s": 340.6242319980339,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_9/nirs/sub-sub_9_task-Motor_run-9_nirs.snirf",
+   "size": 923559
+  }
+ ],
+ "sidecars": [
+  {
+   "SamplingFrequency": 10.172526041666668,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_1/nirs/sub-sub_task-Motor_run-1_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_10/nirs/sub-sub_task-Motor_run-10_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_11/nirs/sub-sub_task-Motor_run-11_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_12/nirs/sub-sub_task-Motor_run-12_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_13/nirs/sub-sub_task-Motor_run-13_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_14/nirs/sub-sub_task-Motor_run-14_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666668,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_15/nirs/sub-sub_task-Motor_run-15_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_16/nirs/sub-sub_task-Motor_run-16_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_17/nirs/sub-sub_task-Motor_run-17_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_18/nirs/sub-sub_task-Motor_run-18_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_19/nirs/sub-sub_task-Motor_run-19_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_2/nirs/sub-sub_task-Motor_run-2_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666668,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_20/nirs/sub-sub_task-Motor_run-20_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_3/nirs/sub-sub_task-Motor_run-3_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666668,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_4/nirs/sub-sub_task-Motor_run-4_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666668,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_5/nirs/sub-sub_task-Motor_run-5_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_6/nirs/sub-sub_task-Motor_run-6_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_7/nirs/sub-sub_task-Motor_run-7_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_8/nirs/sub-sub_task-Motor_run-8_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sub-sub_9/nirs/sub-sub_task-Motor_run-9_nirs.json"
+  }
+ ],
+ "participants": [
+  {
+   "n": 20,
+   "ages": [
+    20.0,
+    21.0,
+    19.0,
+    18.0,
+    20.0,
+    23.0,
+    20.0,
+    19.0,
+    20.0,
+    21.0,
+    22.0,
+    21.0,
+    23.0,
+    22.0,
+    21.0,
+    20.0,
+    19.0,
+    20.0,
+    22.0,
+    21.0
+   ],
+   "groups": {},
+   "path": "Handgripping data .snirs for bids extracted files.zip!Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/participants.tsv"
+  }
+ ],
+ "channels_tsv": [],
+ "events_types": {
+  "rest": 240,
+  "hand_grip": 200
+ },
+ "errors": [],
+ "exts": {
+  "json": 82,
+  "tsv": 81,
+  "snirf": 40,
+  "csv": 1
+ },
+ "n_files": 1,
+ "bytes": 31410427,
+ "n_entries": 204,
+ "bids_dirs": [
+  "nirs"
+ ],
+ "dup_skipped": 19,
+ "kind_counts": {
+  "readme": 1,
+  "participants": 1,
+  "snirf": 40,
+  "generic": 42,
+  "events": 20,
+  "nirs_json": 20
+ },
+ "state": "measured",
+ "seconds": 2.7,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

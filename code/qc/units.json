@@ -1,0 +1,59 @@
+{
+ "id": "figshare_30953618",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_30953618/bids",
+ "n_recordings": 17,
+ "n_read": 17,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 17,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 17
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 680
+   },
+   "units_snirf": {
+    "none": 680
+   },
+   "median_channel_sd_p50": 0.000339344,
+   "median_channel_sd_range": [
+    0.000124379,
+    0.00385742
+   ],
+   "median_level_p50": 0.0116184,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.1725": 17
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 3e-06,
+  "time_unit": {
+   "s": 17
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 17,
+  "events_total": 374,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 17,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 1.9
+}

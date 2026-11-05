@@ -1,4 +1,4 @@
-# An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)
+# fNIRS during motor hand-gripping with NIRSport2 (Akhter 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -58,3 +58,10 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) signals reco
 
 - the release holds 20 runs, but runs 2 and 19, 3 and 12, and 20 and 15 are identical files; the data of three of the 20 participants are therefore not in the release, and which participant each duplicated recording belongs to is unknown.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_30953618/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.1117_1.nph.13.s3.s32604.pdf: open-access PDF of the paper (CC-BY).

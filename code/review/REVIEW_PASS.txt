@@ -1,0 +1,3 @@
+REVIEW FIX resolved and re-gated (coordinator lane 7, 2026-11-05T07:58:57Z)
+review: R6/reviews/figshare_30953618.md
+verify: R6/reviews/verify/figshare_30953618.md (VERIFY: RESOLVED on current tree, code lane A l7/codeA/RESULT.tsv) ; load check LOAD_OK (R6/loadcheck/figshare_30953618.json)
