@@ -1,0 +1,60 @@
+# An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset contains functional near-infrared spectroscopy (fNIRS) signals recorded during hand-gripping tasks. Data were collected from 20 healthy participants using the NIRSport2 system (NIRx Medical Technologies, Germany) at a sampling frequency of 10.1725 Hz. Each subject's data acquisition [...]
+
+## Source
+
+- Repository: figshare (figshare:30953618)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.30953618.v1
+- URL: https://figshare.com/articles/dataset/_b_An_fNIRS_Dataset_of_Motor_Hand-Gripping_Activity_Using_the_NIRSport2_System_snirf_and_Meta_dataset_b_/30953618
+- Creators (repository metadata): Jamila Akhter; Hammad Nazeer; Noman Naseer
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1117/1.NPh.13.S3.S32604 (fNIRS dataset of motor hand-gripping activity using the NIRSport2 system) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 17 of 17 selected (snirf files in the release); subjects: 17; total duration: 1.608 h.
+- fNIRS recording files found by the census, by format: {'snirf': 20, 'duplicates_across_entities': 3}. Only the snirf files were converted.
+- 3 files hold the same data as another file (same signal fingerprint) and were converted once.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 1}. They stay available from the source repository.
+- 3 recording(s) appear byte-identical under two different subject/session folders of the release; each is kept once (first by path order), so its true subject/session cannot be told from the release.
+- Tasks (BIDS task labels): Motor.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): BIDS channels.tsv units: AU; raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 680}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 17 converted subjects. Columns sex, age come from the source participants.tsv or the recording file headers (17 subjects).
+- sex and age from the release's participants.tsv; the recordings labelled 12, 15 and 19 are byte-identical to those released as 3, 20 and 2, whose listed sex/age differ, so the demographics of 12, 15 and 19 may not belong to the data
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 17 of 17 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 374 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 17 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- The release's BIDS part gives one identical block timetable for every run (rest 30 s, then 11 x [hand_grip 10 s, rest 20 s], final rest); these are protocol times, not recorded triggers.
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): rest; hand_grip.
+
+## Known gaps
+
+- the release holds 20 runs, but runs 2 and 19, 3 and 12, and 20 and 15 are identical files; the data of three of the 20 participants are therefore not in the release, and which participant each duplicated recording belongs to is unknown.
+
