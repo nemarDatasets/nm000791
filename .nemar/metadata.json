@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during motor hand-gripping with NIRSport2 (Akhter 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from healthy participants performing a motor hand-gripping task, acquired with the NIRSport2 system (NIRx) at about 10.17 Hz with 760 and 850 nm wavelengths. The task follows a block design of 30 s rest followed by repeated 10 s hand-grip and 20 s rest periods. This copy is converted to BIDS-NIRS (SNIRF) from the public figshare release and contains 17 unique recordings, with continuous-wave intensity data and optode positions in a template space.",
-  "methods_description": "Data were collected from healthy participants using a NIRx NIRSport2 continuous-wave fNIRS system (760 and 850 nm, sampling rate 10.1725 Hz) during a block-design hand-gripping task: 30 s initial rest, then 11 blocks of 10 s hand grip and 20 s rest, ending with a final rest. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy adult participants. Data were collected with a NIRx NIRSport2 system (10.1725 Hz, 760/850 nm, 8 sources, 8 detectors, 20 channels) over the motor cortex. The task used a block design of 10 s hand-gripping alternating with 20 s rest. This copy is converted to BIDS-NIRS (SNIRF) from the public figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 continuous-wave system at 10.1725 Hz using 760 and 850 nm wavelengths, with 8 sources and 8 detectors forming 20 channels at 3 cm separation, placed over the motor cortex according to the 10-20 system. Participants performed hand-gripping in 10 s task blocks separated by 20 s rest periods, with an initial 30 s rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "hand grip"
+      "term": "motor cortex"
     },
     {
-      "term": "motor activity"
+      "term": "hand grip"
     },
     {
       "term": "NIRSport2"
@@ -77,5 +77,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "a655fc3b68a5044a146c35416a78628d7e185bb23a55d43f503c2fad9bf26a94"
+  "source_hash": "31e9aa0d5b6aa0ba6d4055e972f9f48699a4c916e74c80083e3bb09f2dba9e3f"
 }
