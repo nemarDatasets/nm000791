@@ -27,5 +27,9 @@
       "URL": "https://figshare.com/articles/dataset/_b_An_fNIRS_Dataset_of_Motor_Hand-Gripping_Activity_Using_the_NIRSport2_System_snirf_and_Meta_dataset_b_/30953618"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.13.S3.S32604)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.13.S3.S32604).",
+  "EthicsApprovals": [
+    "Experimental data collection is approved by the institutional review board at Air University, Islamabad",
+    "This dataset is documented under the ethical approval number: AU/EA/2022/02/011."
+  ]
 }

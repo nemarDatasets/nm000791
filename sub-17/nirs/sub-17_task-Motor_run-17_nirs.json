@@ -6,5 +6,7 @@
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 340.23,
   "RecordingType": "continuous",
-  "Manufacturer": "NIRx Medizintechnik GmbH"
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": "montage according to the 10-20 system, over motor cortex (see README)"
 }

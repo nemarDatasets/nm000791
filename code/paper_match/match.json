@@ -1,0 +1,328 @@
+{
+ "nm": "nm000791",
+ "written_utc": "2026-11-08T17:04:32Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000791",
+  "branch": "main",
+  "sha": "6ac1268eac9fc88797cf79e814b889c4be5e569a",
+  "commit_date": "2026-11-05T20:00:13+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:51:42Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1117/1.nph.13.s3.s32604",
+  "title": "fNIRS dataset of motor hand-gripping activity using the NIRSport2 system",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf",
+  "indexed_text": "text/nm000791__0.txt",
+  "kind": "paper",
+  "first_author": "Jamila Akhter",
+  "year": 2026,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000791.txt",
+  "meta": "text/nm000791.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data paper of the figshare dataset (folder structure of the Figshare upload described)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.30953618.v1 and https://doi.org/10.1117/1.NPh.13.S3.S32604",
+    "quote": "Figure 5 represents the folder and subfolder structure of the dataset uploaded to Figshare, including the raw fNIRS data files and associated metadata and BIDS-related files.",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 5, paragraph 22 of text/nm000791__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "20 right-handed participants (10 male, 10 female)",
+    "deposit": "17 sub-* folders: the release holds 20 runs but 3 are byte-identical duplicates",
+    "quote": "a total of twenty right-handed participants are enrolled, consisting of 10 male and 10 female participants",
+    "location": "page 2",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 8 of text/nm000791__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "hand-gripping, 10 trials of 10-s activity / 20-s rest",
+    "deposit": "TaskName Motor",
+    "quote": "Following the 30 sec initial rest, ten trials of activity and rest periods are started.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 16 of text/nm000791__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRx NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 optodes, 20 channels, 3 cm",
+    "deposit": "NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/850",
+    "quote": "The NIRSport2 device (NIRx Medizintechnik GmbH, Germany) is used to record hemodynamic cortical activity with a sampling frequency of 10.1725 Hz",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 1, paragraph 2 of text/nm000791__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Akhter J., Nazeer H., Naseer N. (Air University Islamabad)",
+    "deposit": "Authors: Jamila Akhter; Hammad Nazeer; Noman Naseer"
+   },
+   {
+    "what": "dates",
+    "paper": "Neurophotonics 2026",
+    "deposit": "figshare record 2026, v1"
+   }
+  ],
+  "note": "three of the 20 participants are missing from the release (duplicated runs), hence 17 subjects"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-01/nirs/sub-01_task-Motor_run-1_nirs.json (Manufacturer; 1 distinct value(s) over 17 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "The NIRSport2 device (NIRx Medizintechnik GmbH, Germany) is used to record hemodynamic cortical activity with a sampling frequency of 10.1725 Hz",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 1, paragraph 2 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport2",
+    "quote": "The NIRSport2 device (NIRx Medizintechnik GmbH, Germany) is used to record hemodynamic cortical activity with a sampling frequency of 10.1725 Hz",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 1, paragraph 2 of text/nm000791__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.1725,
+    "file": "sub-01/nirs/sub-01_task-Motor_run-1_nirs.json (SamplingFrequency; 1 distinct value(s) over 17 sidecars)"
+   },
+   "paper": {
+    "value": 10.1725,
+    "quote": "The sampling frequency of the NIRSport2 device is 10.1725 Hz, and the acquired signal is in the form of light intensity.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 18 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-Motor_run-1_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "The NIRSport2 system is equipped with two (760 and 850 nm) wavelengths of near-infrared light",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 18 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-Motor_run-1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 17 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "NIRSport2 is provided with a montage consisting of eight emitters and eight detectors, placed onto the scalp surface and following a 10 to 20 standard system.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 17 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-Motor_run-1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 17 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "NIRSport2 is provided with a montage consisting of eight emitters and eight detectors, placed onto the scalp surface and following a 10 to 20 standard system.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 17 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 20,
+    "file": "sub-01/nirs/sub-01_task-Motor_run-1_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "The arrangement of the optodes (montage) is presented in Fig. 2, which creates a total of twenty channels (emitter-detector pair).",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 18 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (mm)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "NIRSport2 is provided with a montage consisting of eight emitters and eight detectors, placed onto the scalp surface and following a 10 to 20 standard system.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 17 of text/nm000791__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "Emitters and detectors are positioned onto the motor cortex for this experimental data collection, with a separation of 3 cm from one another.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 18 of text/nm000791__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "motor cortex"
+    ],
+    "quote": "Emitters and detectors are positioned onto the motor cortex for this experimental data collection",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 4, paragraph 18 of text/nm000791__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 17,
+    "file": "sub-* folders (17); participants.tsv rows 17"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "a total of twenty right-handed participants are enrolled, consisting of 10 male and 10 female participants",
+    "location": "page 2",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 8 of text/nm000791__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "the release holds 17 distinct participants"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": {
+    "value": 20.588,
+    "file": "participants.tsv column age (aggregate of 17 values)"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "selected participant ages are in the range of 20 /C6 1.7 years",
+    "location": "page 2",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 8 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "printed as '20 /C6 1.7' (the ± glyph is lost in the PDF text)"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": {
+    "value": 1.278,
+    "file": "participants.tsv column age (aggregate)"
+   },
+   "paper": {
+    "value": 1.7,
+    "quote": "selected participant ages are in the range of 20 /C6 1.7 years",
+    "location": "page 2",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 8 of text/nm000791__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": {
+    "value": "year",
+    "file": "participants.json age Units"
+   },
+   "paper": {
+    "value": "years",
+    "quote": "selected participant ages are in the range of 20 /C6 1.7 years",
+    "location": "page 2",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 8 of text/nm000791__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Twenty healthy right-handed participants",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 1, paragraph 2 of text/nm000791__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "healthy right-handed young adults"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "institutional review board at Air University, Islamabad",
+   "quote": "Experimental data collection is approved by the institutional review board at Air University, Islamabad",
+   "location": "page 2",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 9 of text/nm000791__0.txt]"
+  },
+  "protocol_number": {
+   "value": "AU/EA/2022/02/011",
+   "quote": "This dataset is documented under the ethical approval number: AU/EA/2022/02/011.",
+   "location": "page 2",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 9 of text/nm000791__0.txt]"
+  },
+  "consent": {
+   "value": "written consent for the procedure and use of data from each subject",
+   "quote": "written consent for the experimental procedure and use of data for research is taken from each subject",
+   "location": "page 2",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13580398.1/PMC13580398.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1117/1.nph.13.s3.s32604; page 2, paragraph 9 of text/nm000791__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during motor hand-gripping with NIRSport2 (Akhter 2026)",
+  "parsed": {
+   "surname": "Akhter",
+   "year": 2026
+  },
+  "document_first_author": "Jamila Akhter",
+  "document_year": 2026,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
