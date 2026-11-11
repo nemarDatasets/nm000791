@@ -1,3 +1,8 @@
+1.0.3
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - derivatives/fnirs-montage/: fNIRS montage derivative added (41 text file(s), checked against its MANIFEST.sha256 and the montage QA).
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 6ac1268eac9f; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.1117_1.nph.13.s3.s32604.txt (CC-BY).
