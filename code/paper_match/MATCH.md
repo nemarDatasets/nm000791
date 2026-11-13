@@ -2,7 +2,7 @@
 
 - Paper: Jamila Akhter (first author) (2026). fNIRS dataset of motor hand-gripping activity using the NIRSport2 system. Neurophotonics. https://doi.org/10.1117/1.nph.13.s3.s32604
 - Association: confirmed (data statement: data paper of the figshare dataset (folder structure of the Figshare upload described) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.f [...]; N: 20 right-handed participants (10 male, 10 female) / deposit 17 sub-* folders: the release holds 20 runs but 3 are byte-identical duplicates; task: hand-gripping, 10 trials of 10-s activity / 20-s rest / deposit TaskName Motor; device: NIRx NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 optodes, 20 channels, 3 cm / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/85 [...]; authors: Akhter J., Nazeer H., Naseer N. (Air University Islamabad) / deposit Authors: Jamila Akhter; Hammad Nazeer; Noman Naseer).
-- Match made by the facts lane against commit 6ac1268eac9fc88797cf79e814b889c4be5e569a; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 6ac1268eac9f of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
