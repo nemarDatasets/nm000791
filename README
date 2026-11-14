@@ -1,4 +1,6 @@
-# fNIRS during motor hand-gripping with NIRSport2 (Akhter 2026)
+# fNIRS with motion during hand gripping in healthy young adults (Akhter 2026)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.13.s3.s32604-blue)](https://doi.org/10.1117/1.nph.13.s3.s32604)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 

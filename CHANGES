@@ -1,3 +1,8 @@
+1.0.5
+  - Name changed to "fNIRS with motion during hand gripping in healthy young adults (Akhter 2026)" (was "fNIRS during motor hand-gripping with NIRSport2 (Akhter 2026)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
