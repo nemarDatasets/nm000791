@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during hand gripping in healthy young adults (Akhter 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy young adults. Data were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, with an 8-source by 8-detector montage (20 channels) placed over the motor cortex. The task alternated 10-s hand-grip blocks with 20-s rest periods. This BIDS-NIRS (SNIRF) copy contains 17 converted recordings.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz (760/850 nm) using 8 sources and 8 detectors forming 20 channels with 3 cm separation, placed over the motor cortex according to the 10-20 system. Participants performed hand gripping in blocks of 10 s separated by 20 s of rest, preceded by a 30 s initial rest.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy young adults. Data were collected with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, 8 sources and 8 detectors forming 20 channels over the motor cortex. Each run alternates 10-s grip blocks with 20-s rest. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, covering 17 recordings.",
+  "methods_description": "Recordings used a NIRx NIRSport2 continuous-wave system (760/850 nm, 10.1725 Hz) with an 8-source, 8-detector montage (20 channels, 3 cm separation) placed over the motor cortex per the 10-20 system. Participants performed hand-gripping in 10 trials of 10 s activity separated by 20 s rest, with an initial 30 s rest period.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "3f4780fd664c86f6a47aaffd5db1910eb180fb2e833661acc864a7505dbe96ad"
+  "source_hash": "a9b3501352af8e4bf9043c8f97563d9bb32cecaec5a8be0c0e20527308702368"
 }
