@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during hand gripping in healthy young adults (Akhter 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy young adults. Data were collected with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, 8 sources and 8 detectors forming 20 channels over the motor cortex. Each run alternates 10-s grip blocks with 20-s rest. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, covering 17 recordings.",
-  "methods_description": "Recordings used a NIRx NIRSport2 continuous-wave system (760/850 nm, 10.1725 Hz) with an 8-source, 8-detector montage (20 channels, 3 cm separation) placed over the motor cortex per the 10-20 system. Participants performed hand-gripping in 10 trials of 10 s activity separated by 20 s rest, with an initial 30 s rest period.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy young adults. Data were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources, 8 detectors, 20 channels) over the motor cortex. The task used a block design of 10-s grip periods alternating with 20-s rest, and the recordings are provided in SNIRF format organized according to BIDS-NIRS.",
+  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 continuous-wave system at 10.1725 Hz using wavelengths of 760 and 850 nm. Eight sources and eight detectors were placed over the motor cortex following the 10-20 system, giving 20 channels at 3 cm separation. Participants performed 10 hand-gripping trials of 10 s each, separated by 20 s of rest, after an initial 30 s rest period.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "hand gripping"
+      "term": "hand grip"
     },
     {
       "term": "Motor Cortex",
@@ -30,9 +30,6 @@
     },
     {
       "term": "NIRSport2"
-    },
-    {
-      "term": "motor task"
     },
     {
       "term": "SNIRF"
@@ -80,5 +77,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "a9b3501352af8e4bf9043c8f97563d9bb32cecaec5a8be0c0e20527308702368"
+  "source_hash": "b6cea73959b46c27fc360066ab2097cbba3de5e48adcaad7aa50dace0c763492"
 }
