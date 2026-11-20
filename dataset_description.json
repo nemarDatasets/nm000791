@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS with motion during hand gripping in healthy young adults (Akhter 2026)",
+  "Name": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
