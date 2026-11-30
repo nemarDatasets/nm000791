@@ -40,8 +40,8 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) signals reco
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 17 of 17 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -63,18 +63,18 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) signals reco
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_30953618/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_30953618/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year; images, documents and editor debris removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- sourcedata/paper/10.1117_1.nph.13.s3.s32604.pdf: open-access PDF of the paper (CC-BY).
+- sourcedata/paper/10.1117_1.nph.13.s3.s32604.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
 
 ## Paper and verification
 
 - Paper: Jamila Akhter (first author) (2026). fNIRS dataset of motor hand-gripping activity using the NIRSport2 system. Neurophotonics. https://doi.org/10.1117/1.nph.13.s3.s32604
 - Association with this dataset: confirmed (data statement: data paper of the figshare dataset (folder structure of the Figshare upload described) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.f [...]; N: 20 right-handed participants (10 male, 10 female) / deposit 17 sub-* folders: the release holds 20 runs but 3 are byte-identical duplicates; task: hand-gripping, 10 trials of 10-s activity / 20-s rest / deposit TaskName Motor; device: NIRx NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 optodes, 20 channels, 3 cm / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/85 [...]; authors: Akhter J., Nazeer H., Naseer N. (Air University Islamabad) / deposit Authors: Jamila Akhter; Hammad Nazeer; Noman Naseer).
 - Checked against this deposit at commit 6ac1268eac9f (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1117_1.nph.13.s3.s32604.pdf, sourcedata/paper/10.1117_1.nph.13.s3.s32604.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Copy in this deposit: sourcedata/paper/10.1117_1.nph.13.s3.s32604.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (8): device.make (NIRx); device.sampling_rate_hz (10.1725); device.wavelengths_nm (760, 850); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.age_mean (20); participants.age_unit (years).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (17 files) (doi:10.1117/1.nph.13.s3.s32604, page 1, paragraph 2); NIRSPlacementScheme = montage according to the 10-20 system, over motor cortex (see README) in *_nirs.json (17 files) (doi:10.1117/1.nph.13.s3.s32604, page 4, paragraph 17; rule: descriptive); EthicsApprovals = Experimental data collection is approved by the institutional review board at Air University, Islamabad, This dataset is [...] in dataset_description.json (doi:10.1117/1.nph.13.s3.s32604, page 2, paragraph 9).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (motor cortex); participants.population (adults).
