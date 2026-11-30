@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a hand-gripping motor task in healthy young adults using the NIRSport2 system. Data were sampled at 10.1725 Hz at 760 and 850 nm over the motor cortex. The task alternated 10-s grip periods with 20-s rest periods. This BIDS-NIRS copy holds 17 SNIRF recordings from a public figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 3 cm source-detector distance, 760/850 nm, 10.1725 Hz) placed over the motor cortex according to the 10-20 system. Participants performed 10 hand-gripping trials of 10 s, each followed by 20 s of rest, after an initial 30 s rest period.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a hand-gripping motor task in healthy young adults. Data were collected with a NIRx NIRSport2 system (760 and 850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) positioned over the motor cortex. The task used a block design of 10 s grip periods alternating with 20 s rest. This BIDS-NIRS copy provides 17 SNIRF recordings from the original figshare release.",
+  "methods_description": "fNIRS signals were recorded with a NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, with 8 sources and 8 detectors forming 20 channels (3 cm separation) placed over the motor cortex according to the 10-20 system. Each run had an initial 30 s rest followed by 11 blocks of 10 s hand gripping and 20 s rest, and a final rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,7 @@
       "term": "functional near-infrared spectroscopy"
     },
     {
-      "term": "hand grip"
+      "term": "hand gripping"
     },
     {
       "term": "Motor Cortex",
@@ -33,6 +33,9 @@
     },
     {
       "term": "SNIRF"
+    },
+    {
+      "term": "motor task"
     }
   ],
   "related_identifiers": [
@@ -68,8 +71,6 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -78,5 +79,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "c41a8eddbdc09e61676be974fd6cf0886db7e5cea600aacd1e6edbb2f488f930"
+  "source_hash": "346febf4f297d5e3491c3e11518af80ae09efa7304276eec0a0e599ef336223e"
 }
