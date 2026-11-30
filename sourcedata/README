@@ -21,3 +21,7 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.1117_1.nph.13.s3.s32604.pdf: fNIRS dataset of motor hand-gripping activity using the NIRSport2 system (https://doi.org/10.1117/1.nph.13.s3.s32604), publishedVersion (PMC), licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+
+## Changes in version 1.0.11 (2026-11-29)
+
+Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.11 for the list. The upstream record (SourceDatasets) still holds the original files.
