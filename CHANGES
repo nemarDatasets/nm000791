@@ -1,3 +1,7 @@
+1.0.12 2026-11-29
+  - README title set to the dataset Name "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)" (it was "fNIRS with motion during hand gripping in healthy young adults (Akhter 2026)").
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-29
   - SNIRF metadata scrubbed in 11 BIDS recording(s): MeasurementDate set to 1 January of the recording year (51 tag(s) over tree and archives). Signal data unchanged.
   - sourcedata/figshare_30953618/Handgripping data .snirs for bids extracted files.zip: rewritten; 40 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/.ipynb_checkpoints/, Handgripping data .snirs for bids extracted files/Handgripping data .snirs for bids extracted files/sourcedata/.ipynb_checkpoints/). Other entries unchanged.
