@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System (.snirf and Meta dataset)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a hand-gripping motor task in healthy young adults. Data were collected with a NIRx NIRSport2 system (760 and 850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) positioned over the motor cortex. The task used a block design of 10 s grip periods alternating with 20 s rest. This BIDS-NIRS copy provides 17 SNIRF recordings from the original figshare release.",
-  "methods_description": "fNIRS signals were recorded with a NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, with 8 sources and 8 detectors forming 20 channels (3 cm separation) placed over the motor cortex according to the 10-20 system. Each run had an initial 30 s rest followed by 11 blocks of 10 s hand gripping and 20 s rest, and a final rest.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a motor hand-gripping task in healthy young adults using the NIRSport2 system. Signals were sampled at 10.1725 Hz at 760 and 850 nm over the motor cortex with 8 sources and 8 detectors (20 channels). Each run follows a block design of 10 s of hand gripping alternating with 20 s of rest. This BIDS-NIRS copy in SNIRF format contains 17 subjects.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz and wavelengths of 760 and 850 nm. The montage used 8 sources and 8 detectors forming 20 channels at 3 cm separation, placed over the motor cortex according to the 10-20 system. The protocol was an initial 30 s rest followed by 11 blocks of 10 s hand gripping and 20 s rest, ending with a final rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "NIRSport2"
     },
     {
-      "term": "SNIRF"
+      "term": "motor task"
     },
     {
-      "term": "motor task"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,7 @@
     "nirs"
   ],
   "sizes": [
-    "57.10 MB (20 files)"
+    "99.79 MB (32 files)"
   ],
   "formats": [
     ".json",
