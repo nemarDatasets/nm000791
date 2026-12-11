@@ -1,12 +1,12 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label preserving the numeric code of the upstream Figshare release (sub-01, sub-04 through sub-19; 17 distinct recordings retained after omitting byte-identical copies 2, 3, and 20)"
   },
   "sex": {
-    "Description": "Sex as given in the source"
+    "Description": "Participant sex (M or F) from the upstream participants.tsv for the 14 uniquely mapped recordings; set to n/a for sub-12, sub-15, and sub-19 (byte-identical in upstream to runs 3, 20, and 2 with conflicting demographic entries) so they are not used as demographically labeled data"
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Description": "Participant age in years from the upstream participants.tsv for the 14 uniquely mapped recordings; set to n/a for sub-12, sub-15, and sub-19 (byte-identical in upstream to runs 3, 20, and 2 with conflicting demographic entries) so they are not used as demographically labeled data",
     "Units": "year"
   }
 }
