@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of hand-gripping activity from healthy young adults, acquired with the NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. Participants performed repeated 10-s hand-grip trials separated by 20-s rest periods. The optode montage covered the motor cortex. The release is a BIDS-NIRS conversion of a public figshare deposit with SNIRF recordings from 17 subjects.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 3 cm separation) at 10.1725 Hz with wavelengths of 760 and 850 nm. The montage followed the 10-20 system over the motor cortex. Each run began with a 30 s rest, followed by 11 blocks of 10 s hand gripping and 20 s rest, and ended with a final rest period.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a hand-gripping motor task in healthy young adults using the NIRSport2 system. Data were sampled at 10.1725 Hz at 760 and 850 nm. This copy is a BIDS-NIRS conversion (SNIRF format) of 17 distinct recordings from the public figshare release, with a block design of rest and hand-grip periods.",
+  "methods_description": "fNIRS signals were recorded from healthy participants with a NIRx NIRSport2 system at 10.1725 Hz using wavelengths of 760 and 850 nm. The protocol consisted of an initial 30 s rest followed by 11 blocks of 10 s hand gripping and 20 s rest, then a final rest period. Raw continuous-wave intensity was stored in SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,21 +18,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "hand gripping"
-    },
-    {
-      "term": "Motor Cortex",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "hand grip"
+    },
+    {
+      "term": "motor task"
     },
     {
       "term": "NIRSport2"
     },
     {
-      "term": "motor task"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -66,6 +66,7 @@
     "99.79 MB (32 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -76,5 +77,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e00f37cb503daa53f72f14b87c7848691653d94538cd3ca9a1e7a5e7117a9132"
+  "source_hash": "6ecce74d652061177cf14adfa65ed67884a7a3acadd5fe203941cc86f71d089f"
 }
