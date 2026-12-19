@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS Dataset of Motor Hand-Gripping Activity Using the NIRSport2 System",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a hand-gripping motor task in healthy young adults using the NIRSport2 system. Data were sampled at 10.1725 Hz at 760 and 850 nm. This copy is a BIDS-NIRS conversion (SNIRF format) of 17 distinct recordings from the public figshare release, with a block design of rest and hand-grip periods.",
-  "methods_description": "fNIRS signals were recorded from healthy participants with a NIRx NIRSport2 system at 10.1725 Hz using wavelengths of 760 and 850 nm. The protocol consisted of an initial 30 s rest followed by 11 blocks of 10 s hand gripping and 20 s rest, then a final rest period. Raw continuous-wave intensity was stored in SNIRF files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a hand-gripping motor task in healthy young adults, using the NIRSport2 system at about 10.17 Hz with 760 and 850 nm wavelengths. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release and includes 17 distinct recordings with a block design of rest and hand-grip periods. Participant demographics are marked as unknown for three recordings whose upstream files were duplicated.",
+  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz at wavelengths of 760 and 850 nm (continuous-wave intensity). Participants performed a block-design hand-gripping task: 30 s of rest, then 11 blocks of 10 s hand grip followed by 20 s rest, and a final rest period.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,9 +18,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "hand grip"
@@ -33,6 +31,11 @@
     },
     {
       "term": "SNIRF"
+    },
+    {
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     }
   ],
   "related_identifiers": [
@@ -77,5 +80,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "6ecce74d652061177cf14adfa65ed67884a7a3acadd5fe203941cc86f71d089f"
+  "source_hash": "9b25664242979285c47bdc7307b2ec699fb2217e5946d8045b48d2c8b1f51fc6"
 }
